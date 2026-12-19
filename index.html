@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>KAZU SHOP – Robux Top Up</title>
+<meta name="claude:search" content="Portfolio and info website for KAZU SHOP, a Philippine Robux top-up seller. Features 3D Roblox-style avatars, floating Robux coins, a rates table in pesos, legit vouches link, a five-step how-to-buy guide and TikTok contact. Black, dark red, white and silver gaming theme.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0a0a0c;--bk2:#15151a;--rd:#b3121f;--rd2:#6e0a13;--wh:#f5f5f7;--sv:#b9bdc6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bk);color:var(--wh);font-family:Poppins,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.bg{font-family:Bungee,Impact,sans-serif;font-weight:400}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:20px;padding:12px 5vw;background:rgba(10,10,12,.4);backdrop-filter:blur(10px);border-bottom:1px solid #3a0d12}
+.logo{font-family:Bungee;font-size:1.3rem;display:flex;align-items:center;gap:8px}
+.logo i{width:26px;height:26px;background:linear-gradient(135deg,var(--rd),#ff3b4a);transform:rotate(12deg);border-radius:4px;box-shadow:0 0 14px var(--rd)}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:.85rem;letter-spacing:.06em}
+.links a{color:var(--sv);transition:.2s}.links a:hover{color:#fff;text-shadow:0 0 10px var(--rd)}
+.btn{display:inline-block;padding:14px 28px;min-height:48px;border-radius:10px;font-weight:700;letter-spacing:.05em;cursor:pointer;border:2px solid var(--rd);transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.btn.p{background:linear-gradient(180deg,#e0192b,var(--rd2));box-shadow:0 6px 0 #3a060b,0 10px 24px rgba(179,18,31,.4)}
+.btn.s{background:transparent;color:var(--wh);border-color:var(--sv)}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 8px 0 #3a060b,0 0 30px rgba(224,25,43,.7)}
+.btn:active{transform:translateY(3px)}
+.nb{padding:10px 18px;min-height:40px;font-size:.8rem}
+#mb{display:none;background:none;border:2px solid var(--sv);color:#fff;font-size:1.3rem;border-radius:8px;width:44px;height:44px;margin-left:auto}
+section{padding:90px 5vw;position:relative}
+.t{font-size:clamp(1.8rem,5vw,3.2rem);text-align:center;margin-bottom:12px;text-shadow:0 0 24px rgba(179,18,31,.6)}
+.sub{text-align:center;color:var(--sv);max-width:680px;margin:0 auto 44px}
+#home{display:flex;align-items:center;margin-top:-66px;height:100svh;min-height:600px;padding:66px 5vw 0;overflow:hidden;position:relative;background:radial-gradient(ellipse at 70% 40%,#3a0a10 0%,var(--bk) 65%)}#home>div:first-child{position:relative;z-index:2;max-width:560px}#home .cv{position:absolute;inset:0;height:100%}#home:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.78),transparent 55%);pointer-events:none}
+#home h1{font-size:clamp(3rem,9vw,7rem);line-height:.95;background:linear-gradient(180deg,#fff,var(--sv));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 var(--rd2))}
+#home h2{font-size:clamp(1.4rem,4vw,2.6rem);color:var(--rd);margin:8px 0 16px;text-shadow:0 0 18px rgba(224,25,43,.5)}
+#home p{color:var(--sv);font-size:1.1rem;margin-bottom:28px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.cv{position:relative;width:100%;height:min(78vh,640px);touch-action:pan-y}
+.cv canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;max-width:1200px;margin:auto;perspective:900px}
+.card{background:linear-gradient(160deg,#1d1d24,#0e0e12);border:1px solid #3a1015;border-radius:18px;padding:26px 12px 22px;text-align:center;transition:transform .15s,box-shadow .3s,border-color .3s;transform-style:preserve-3d;box-shadow:0 14px 30px rgba(0,0,0,.6);will-change:transform}
+.card:hover{border-color:var(--rd);box-shadow:0 20px 40px rgba(0,0,0,.7),0 0 34px rgba(179,18,31,.45)}
+.coin{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#c9ccd4 35%,#6d717c 75%,#3b3e46);border:5px solid #8d919c;box-shadow:inset 0 0 0 4px #e8e9ee,0 8px 18px rgba(0,0,0,.6);display:grid;place-items:center;font-family:Bungee;font-size:1.45rem;color:#2a2d36;animation:spin 5s ease-in-out infinite;transform:translateZ(30px)}
+@keyframes spin{0%,100%{transform:translateZ(30px) rotateY(-25deg)}50%{transform:translateZ(30px) rotateY(25deg)}}
+.amt{font-family:Bungee;font-size:1.5rem}.amt small{display:block;font-size:.7rem;color:var(--sv);font-family:Poppins;letter-spacing:.15em}
+.pr{margin-top:10px;font-size:1.5rem;font-weight:700;color:#ff4b59}
+.cat{text-align:center;font-family:Bungee;color:var(--sv);letter-spacing:.2em;margin-bottom:22px}
+#legit{background:linear-gradient(180deg,var(--bk),#1a070a 50%,var(--bk));text-align:center;overflow:hidden}
+#legit .fc{position:absolute;width:60px;height:60px;border-radius:10px;background:linear-gradient(135deg,#e8e9ee,#6d717c);border:3px solid #fff;box-shadow:0 0 30px rgba(255,255,255,.2);animation:fl 6s ease-in-out infinite;opacity:.55}
+@keyframes fl{50%{transform:translateY(-26px) rotate(12deg)}}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;max-width:1300px;margin:auto}
+.st{background:linear-gradient(160deg,#1c1c23,#0e0e12);border:1px solid #3a1015;border-radius:16px;padding:22px 18px;position:relative;transition:.25s;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.st:hover{transform:translateY(-8px) rotateX(4deg);border-color:var(--rd);box-shadow:0 18px 34px rgba(0,0,0,.6),0 0 26px rgba(179,18,31,.4)}
+.ic{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,#e0192b,var(--rd2));display:grid;place-items:center;font-size:1.7rem;box-shadow:5px 5px 0 #2a0508,0 0 18px rgba(179,18,31,.5);transform:rotate(-6deg);margin-bottom:14px}
+.n{position:absolute;top:10px;right:16px;font-family:Bungee;font-size:3.2rem;color:rgba(255,255,255,.09)}
+.st h3{font-size:1.05rem;margin-bottom:10px}.st p{color:var(--sv);font-size:.9rem;line-height:1.55;margin-bottom:6px}
+#rem{background:linear-gradient(180deg,#4a0910,#2b050a)}
+.rb{max-width:760px;margin:auto;border:3px solid var(--rd);border-radius:20px;padding:34px;background:rgba(0,0,0,.35);box-shadow:0 0 40px rgba(224,25,43,.35),inset 0 0 30px rgba(224,25,43,.2);animation:gl 3s ease-in-out infinite}
+@keyframes gl{50%{box-shadow:0 0 64px rgba(255,50,70,.55),inset 0 0 40px rgba(224,25,43,.3)}}
+.rb ul{list-style:none;display:grid;gap:14px;margin-top:24px}
+.rb li{font-size:clamp(1.1rem,3vw,1.5rem);font-weight:700;padding-left:42px;position:relative}
+.rb li:before{content:"!";position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:6px;background:#fff;color:var(--rd);display:grid;place-items:center;font-family:Bungee;font-size:1rem}
+#contact{text-align:center;background:radial-gradient(ellipse at 50% 60%,#3a0a10,var(--bk) 70%);padding-bottom:40px}
+#contact .cv{height:min(60vh,500px);margin-bottom:10px}
+#contact p{color:var(--sv);margin-bottom:8px}
+.big{font-size:1.2rem;padding:20px 44px;margin-top:20px;animation:pulse 2.2s infinite}
+@keyframes pulse{50%{box-shadow:0 6px 0 #3a060b,0 0 44px rgba(255,40,60,.8)}}
+footer{background:#000;text-align:center;padding:40px 5vw;border-top:2px solid var(--rd);box-shadow:0 -10px 40px rgba(179,18,31,.25);color:var(--sv);line-height:1.9}
+footer b{font-family:Bungee;color:#fff;font-weight:400}
+.dec{display:flex;gap:10px;justify-content:center;margin-bottom:12px}.dec i{width:14px;height:14px;background:var(--rd);transform:rotate(45deg);animation:fl 3s infinite}.dec i:nth-child(2n){background:var(--sv);animation-delay:.5s}
+.uw{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:1200px;margin:auto}.pn{background:linear-gradient(160deg,#1c1c23,#0e0e12);border:1px solid #3a1015;border-radius:16px;padding:20px}.pn h3{font-size:.95rem;margin-bottom:12px;color:var(--sv);letter-spacing:.08em}.its,.tabs{display:flex;flex-wrap:wrap;gap:8px}.it,.tb{background:#202028;border:2px solid #34343e;color:var(--wh);border-radius:8px;padding:9px 12px;font:600 .78rem Poppins,sans-serif;cursor:pointer;transition:.2s;min-height:40px}.it:hover,.tb:hover{border-color:var(--sv);transform:translateY(-2px)}.it.on,.tb.on{border-color:var(--rd);background:#3a0a10;box-shadow:0 0 14px rgba(179,18,31,.5)}.xp{height:14px;background:#26262e;border-radius:4px;overflow:hidden}.xp i{display:block;height:100%;width:40%;background:linear-gradient(90deg,var(--rd2),#ff3b4a);transition:width .4s}.lb{list-style:none;display:grid;gap:8px;font-size:.85rem}.lb li{display:flex;justify-content:space-between;background:#1a1a21;padding:8px 12px;border-left:4px solid var(--rd)}.lb li:first-child{border-color:#fff}.sq{display:inline-block;width:11px;height:11px;background:var(--rd);margin-right:8px;transform:rotate(45deg)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){
+#mb{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0a0a0cf2;padding:18px 5vw;gap:16px;margin:0}.links.o{display:flex}.nb{display:none}
+#home{align-items:flex-start;padding-top:96px;text-align:center}#home>div:first-child{max-width:none;width:100%}#home:after{background:linear-gradient(180deg,rgba(10,10,12,.85),transparent 62%)}.row{justify-content:center}
+section{padding:64px 4vw}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.coin{width:68px;height:68px;font-size:1.1rem}.amt{font-size:1.15rem}.pr{font-size:1.25rem}
+.steps{grid-template-columns:1fr}.rb{padding:22px}}
+</style></head><body>
+<nav><a href="#home" class="logo"><i></i>KAZU SHOP</a><button id="mb" aria-label="Menu">☰</button>
+<div class="links" id="lk"><a href="#home">HOME</a><a href="#rates">ROBUX RATES</a><a href="#legit">LEGIT VOUCHES</a><a href="#how">HOW TO BUY</a><a href="#contact">CONTACT</a></div>
+<a class="btn p nb" target="_blank" rel="noopener" href="https://www.tiktok.com/@kazumainlegitshop?_r=1&_t=ZS-9CKlZqYZfFc">TIKTOK MESSAGE</a></nav>
+
+<section id="home"><div><h1>KAZU SHOP</h1><h2>ROBUX TOP UP</h2><p>Affordable Robux. Easy Ordering. Direct Support.</p>
+<div class="row"><a class="btn p" href="#rates">VIEW RATES</a><a class="btn s" target="_blank" rel="noopener" href="https://www.tiktok.com/@kazumainlegitshop?_r=1&_t=ZS-9CKlZqYZfFc">MESSAGE ME</a></div></div>
+<div class="cv"><canvas id="c1"></canvas></div></section>
+
+<section id="rates"><h2 class="t">CHOOSE YOUR ROBUX</h2><p class="sub">Robux via Plus</p><div class="grid" id="g"></div>
+<h3 class="cat" style="margin-top:56px">HIGHER ROBUX</h3><p class="sub" style="margin-bottom:26px">If you want to top up higher Robux</p><div class="grid" id="g2"></div></section>
+
+<section id="legit"><span class="fc" style="left:8%;top:18%"></span><span class="fc" style="right:10%;top:30%;animation-delay:1s;width:44px;height:44px"></span><span class="fc" style="left:18%;bottom:12%;animation-delay:2s;width:40px;height:40px"></span><span class="fc" style="right:20%;bottom:14%;animation-delay:3s"></span>
+<h2 class="t">PROOF OF LEGITIMACY</h2><p class="sub">Want to check my shop before ordering? You can watch my customer vouches and transaction proofs here.</p>
+<a class="btn p big" target="_blank" rel="noopener" href="https://vt.tiktok.com/ZSGXhQTwA/">WATCH MY LEGIT VOUCHES</a></section>
+
+<section id="how"><h2 class="t">HOW TO BUY</h2><p class="sub">Five easy steps</p><div class="steps">
+<div class="st"><span class="n">1</span><div class="ic">💬</div><h3>STEP 1 — MESSAGE ME</h3><p>Send me a DM to order and get my payment details.</p></div>
+<div class="st"><span class="n">2</span><div class="ic">💳</div><h3>STEP 2 — PAYMENT</h3><p>MOP: CASH G</p><p>Payment first.</p></div>
+<div class="st"><span class="n">3</span><div class="ic">🧾</div><h3>STEP 3 — SEND RECEIPT</h3><p>ꨄ︎ Always send a picture of your receipt.</p><p>ꨄ︎ If you cannot send a picture, type your reference number.</p><p>ꨄ︎ NO RECEIPT = NO ITEM‼️</p><p>ꨄ︎ NO REFUND POLICY‼️</p></div>
+<div class="st"><span class="n">4</span><div class="ic">👤</div><h3>STEP 4 — ACCOUNT DETAILS</h3><p>Once payment is received, fill this up:</p><p>Username:</p><p>Nickname:</p></div>
+<div class="st"><span class="n">5</span><div class="ic">⏳</div><h3>STEP 5 — PROCESSING</h3><p>Wait for your Robux order to be processed. Processing time: 2-3 mins only.</p></div></div></section>
+
+<section id="rem"><h2 class="t">PLEASE READ BEFORE ORDERING!</h2><div class="rb"><ul><li>Payment first.</li><li>Always send your receipt.</li><li>Double-check your username.</li><li>Account must be 16 above.</li><li>Never share your Roblox password.</li><li>Message me for payment details.</li></ul></div></section>
+
+<section id="contact"><div class="cv"><canvas id="c2"></canvas></div>
+<h2 class="t">READY TO GET YOUR ROBUX?</h2><p>If you want to avail Robux, just DM here!</p><p>To get my payment details, PM me directly.</p>
+<a class="btn p big" target="_blank" rel="noopener" href="https://www.tiktok.com/@kazumainlegitshop?_r=1&_t=ZS-9CKlZqYZfFc">MESSAGE KAZU SHOP</a></section>
+
+<footer><div class="dec"><i></i><i></i><i></i><i></i><i></i></div><b>KAZU SHOP © 2026</b><br>ROBUX TOP UP<br>TikTok: @kazumainlegitshop<br>Thank you for visiting KAZU SHOP!</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const g=document.getElementById('g');
+const card=r=>`<div class="card"><div class="coin">R$</div><div class="amt">${r.toLocaleString('en-US')}<small>ROBUX</small></div><div class="pr">₱${r*.6}</div></div>`;
+for(let i=1;i<=10;i++)g.insertAdjacentHTML('beforeend',card(i*50));
+const g2=document.getElementById('g2');for(let i=11;i<=20;i++)g2.insertAdjacentHTML('beforeend',card(i*50));
+document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform=`rotateY(${x*18}deg) rotateX(${-y*18}deg) translateY(-6px)`};c.onpointerleave=()=>c.style.transform=''});
+mb.onclick=()=>lk.classList.toggle('o');lk.onclick=()=>lk.classList.remove('o');
+
+const mob=innerWidth<800,T=THREE;
+const mat=(c,r=.5,m=0,e)=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:m,emissive:e||0,emissiveIntensity:e?.8:0});
+function tex(w,h,fn){const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.anisotropy=4;return t}
+function coin(s){const g=new T.Group(),face=tex(128,128,(x,w)=>{x.fillStyle='#d9dbe1';x.fillRect(0,0,w,w);x.fillStyle='#2a2d36';x.font='bold 54px Impact,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('R$',64,68)});
+const m=new T.Mesh(new T.CylinderGeometry(s,s,s*.18,32),[mat(0xb9bdc6,.25,.9),new T.MeshStandardMaterial({map:face,metalness:.7,roughness:.3}),new T.MeshStandardMaterial({map:face,metalness:.7,roughness:.3})]);
+m.rotation.x=Math.PI/2;m.castShadow=true;g.add(m);return g}
+function avatar(hold){
+const g=new T.Group(),skin=mat(0xf2c230,.6),blk=mat(0x141416,.5),red=mat(0xa80f1c,.5);
+const bx=(w,h,d,m,x,y,z,p=g)=>{const b=new T.Mesh(new T.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=true;p.add(b);return b};
+const shirt=tex(128,128,(x,w)=>{x.fillStyle='#141416';x.fillRect(0,0,w,w);x.fillStyle='#fff';x.font='bold 40px Impact,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('KAZU',64,64)});
+const t=bx(2,2,1,[blk,blk,blk,blk,new T.MeshStandardMaterial({map:shirt,roughness:.5}),blk].length?blk:blk,0,3,0);t.material=[blk,blk,blk,blk,new T.MeshStandardMaterial({map:shirt,roughness:.5}),blk];
+bx(1,2,1,blk,-.5,1,0);bx(1,2,1,blk,.5,1,0);bx(1.02,.35,1.02,red,-.5,.18,0);bx(1.02,.35,1.02,red,.5,.18,0);
+const arm=s=>{const p=new T.Group();p.position.set(s*1.5,4,0);bx(1,2,1,skin,0,-1,0,p);bx(1.04,1,1.04,blk,0,-.5,0,p);g.add(p);return p};
+const L=arm(-1),R=arm(1);
+const head=new T.Mesh(new T.CylinderGeometry(.58,.58,1,32),skin);head.position.y=4.55;head.castShadow=true;g.add(head);
+const fc=tex(128,128,(x,w)=>{x.fillStyle='#111';x.beginPath();x.ellipse(44,56,7,11,0,0,7);x.ellipse(84,56,7,11,0,0,7);x.fill();x.fillStyle='#fff';x.fillRect(46,48,4,5);x.fillRect(86,48,4,5);x.strokeStyle='#111';x.lineWidth=6;x.lineCap='round';x.beginPath();x.arc(64,66,30,.25*Math.PI,.75*Math.PI);x.stroke()});
+const f=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:fc,transparent:true}));f.position.set(0,4.55,.59);g.add(f);
+bx(1.2,.12,1.2,red,0,5.08,.08);bx(.5,.28,.5,red,0,5.22,0);
+if(hold){L.rotation.x=R.rotation.x=-1.1;const c=coin(1.5);c.position.set(0,3.5,1.7);g.add(c);g.userData.coin=c}
+g.userData={L,R,head,coin:g.userData.coin};return g}
+const HERO={top:0x141416,acc:0xa80f1c,pants:0xcfd2d9,hair:0x0c0c0c,style:'spike',txt:'KAZU'},DANCER={top:0xe8e8ec,acc:0x141416,pants:0x9b0d1a,hair:0x1a0f0a,style:'spike',txt:'SHOP'},NPC1={top:0xe8e8ec,acc:0xa80f1c,pants:0x6d717c,hair:0x5a3a22,style:'bun',txt:'R$'},NPC2={top:0x2a2d36,acc:0xc9ccd4,pants:0xc9ccd4,hair:0xb9bdc6,style:'spike',txt:'VIP'};
+function avatar2(o){const g=new T.Group(),skin=mat(0xf2c230,.6),top=mat(o.top,.55),ac=mat(o.acc,.5),pn=mat(o.pants,.75),wh=mat(0xf2f2f2,.45),hx=n=>'#'+n.toString(16).padStart(6,'0');
+const bx=(w,h,d,m,x,y,z,p=g)=>{const b=new T.Mesh(new T.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=true;p.add(b);return b};
+const ft=tex(128,128,(x,w)=>{x.fillStyle=hx(o.top);x.fillRect(0,0,w,w);x.fillStyle=hx(o.acc);x.fillRect(0,0,10,w);x.fillRect(118,0,10,w);x.fillRect(30,96,68,3);x.fillStyle=hx(o.acc);x.font='bold 34px Impact,sans-serif';x.textAlign='center';x.fillText(o.txt,64,60);});
+const t=bx(2,2,1,top,0,3,0);t.material=[top,top,top,top,new T.MeshStandardMaterial({map:ft,roughness:.55}),top];
+bx(1.6,.5,.6,top,0,4.05,-.5);bx(2.04,.22,1.04,ac,0,2.1,0);
+
+const arm=s=>{const p=new T.Group();p.position.set(s*1.5,4,0);bx(1.04,1.5,1.04,top,0,-.75,0,p);bx(1.08,.18,1.08,ac,0,-1.5,0,p);bx(.96,.5,.96,skin,0,-1.75,0,p);g.add(p);return p};
+const leg=s=>{const p=new T.Group();p.position.set(s*.5,2.02,0);bx(.96,1.65,1.0,pn,0,-.83,0,p);bx(.98,.2,1.02,ac,0,-1.6,0,p);bx(.96,.4,1.5,wh,0,-1.82,.2,p);bx(.98,.14,1.54,ac,0,-2,.2,p);g.add(p);return p};
+const L=arm(-1),R=arm(1),LL=leg(-1),RL=leg(1);
+const head=new T.Mesh(new T.CylinderGeometry(.58,.58,1,32),skin);head.position.y=4.55;head.castShadow=true;g.add(head);
+const fc=tex(128,128,(x,w)=>{x.fillStyle='#111';x.beginPath();x.ellipse(44,54,7,11,0,0,7);x.ellipse(84,54,7,11,0,0,7);x.fill();x.fillStyle='#fff';x.fillRect(46,46,4,5);x.fillRect(86,46,4,5);x.strokeStyle='#111';x.lineWidth=6;x.lineCap='round';x.beginPath();x.arc(64,64,30,.25*Math.PI,.75*Math.PI);x.stroke()});
+const f=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:fc,transparent:true}));f.position.set(0,4.55,.59);g.add(f);
+const hm=mat(o.hair,.5);
+if(o.style=='cap'){bx(.9,.1,.5,ac,0,5.05,-.75);bx(1.0,.2,.08,mat(0x050505,.2,.6),0,4.68,.6);const hr=bx(1.2,.5,.3,hm,0,4.5,-.55)}
+if(o.hp){const h=new T.Mesh(new T.TorusGeometry(.68,.06,8,24,Math.PI),ac);h.position.y=4.55;g.add(h);[-.68,.68].forEach(x=>{const c=new T.Mesh(new T.CylinderGeometry(.22,.22,.18,16),ac);c.rotation.z=Math.PI/2;c.position.set(x,4.55,0);g.add(c)})}
+g.userData={L,R,LL,RL,head,torso:t};return g}
+function emote(a,t){const u=a.userData,p=t%5,k=Math.min(1,p/.5)*Math.max(0,Math.min(1,1-(p-3.2)/.5)),e=k*k*(3-2*k);a.position.x=0;a.position.y=0;a.rotation.y=-.2+e*.1;u.R.rotation.set(-2.2*e,0,-.55*e);u.L.rotation.set(Math.sin(t*1.5)*.05,0,-.08);u.RL.rotation.set(0,0,.05);u.LL.rotation.set(-.1*e,0,-.05);u.torso.rotation.z=.04*e;u.head.rotation.x=-.1*e}
+function pet(c){const g=new T.Group();const b=new T.Mesh(new T.BoxGeometry(.9,.8,.9),mat(c,.5));b.castShadow=true;g.add(b);
+[-.28,.28].forEach(x=>{const e=new T.Mesh(new T.ConeGeometry(.17,.38,4),mat(c));e.position.set(x,.58,0);g.add(e);const y=new T.Mesh(new T.SphereGeometry(.07),mat(0x000000));y.position.set(x,.1,.46);g.add(y)});return g}
+function portal(){const g=new T.Group(),m=mat(0x1a1a1f,.3,.6,0x550008),a=(w,h,x,y)=>{const b=new T.Mesh(new T.BoxGeometry(w,h,.25),m);b.position.set(x,y,0);g.add(b)};a(.25,3,-.9,0);a(.25,3,.9,0);a(2.05,.25,0,1.4);a(2.05,.25,0,-1.4);const d=new T.Mesh(new T.PlaneGeometry(1.6,2.7),new T.MeshBasicMaterial({color:0xc9ccd4,transparent:true,opacity:.18,side:2}));g.add(d);return g}
+function build(id,mode){
+const cv=document.getElementById(id),ren=new T.WebGLRenderer({canvas:cv,antialias:!mob,alpha:true});
+ren.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));ren.shadowMap.enabled=!mob;
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(38,1,.1,100);
+sc.add(new T.AmbientLight(0xffffff,.55));const dl=new T.DirectionalLight(0xffffff,1);dl.position.set(5,10,8);dl.castShadow=!mob;sc.add(dl);
+const rl=new T.PointLight(0xff1830,1.6,30);rl.position.set(-5,3,4);sc.add(rl);const rl2=new T.PointLight(0xffffff,.6,30);rl2.position.set(6,6,6);sc.add(rl2);
+const root=new T.Group();sc.add(root);
+const plat=new T.Group();root.add(plat);
+const pl=new T.Mesh(new T.BoxGeometry(9,.6,6),mat(0x16161a,.35,.6));pl.receiveShadow=true;pl.position.y=-.3;plat.add(pl);
+const ring=new T.Mesh(new T.BoxGeometry(9.2,.1,6.2),mat(0xb3121f,.3,.5,0xb3121f));ring.position.y=-.55;plat.add(ring);
+
+const av=avatar2(mode==2?DANCER:HERO);av.scale.setScalar(mode==1?1.05:.7);av.position.y=0;plat.add(av);
+const fl=[],mk=(o,x,y,z,k=1)=>{o.position.set(x,y,z);o.userData={bx:x,by:y,bz:z,k,ph:Math.random()*6};root.add(o);fl.push(o);return o};
+const n=mob?4:7;for(let i=0;i<n;i++){const a=i/n*6.28,c=coin(.45+Math.random()*.25);mk(c,Math.cos(a)*5.2,2+Math.random()*4,Math.sin(a)*2.5-1,1.4)}
+const cols=[0xb3121f,0x1a1a1f,0xc9ccd4,0x8a0e19];
+[[-5.5,1.5,1],[5.8,3,-1],[-4,6.2,-2],[4.5,6.8,0]].forEach((p,i)=>{const b=new T.Mesh(new T.BoxGeometry(1.8,.3,1.8),mat(cols[i],.4,.4,i%2?0:0x330005));b.castShadow=true;mk(b,p[0],p[1],p[2],.8)});
+
+
+const gp=new T.BufferGeometry(),N=mob?60:140,pa=new Float32Array(N*3);for(let i=0;i<N*3;i++)pa[i]=(Math.random()-.5)*(i%3==1?12:18);gp.setAttribute('position',new T.BufferAttribute(pa,3));
+const pts=new T.Points(gp,new T.PointsMaterial({color:0xff4050,size:.16}));sc.add(pts);
+const npcs=[];if(0){[[-7.5,1.2,NPC1],[8,2.2,NPC2]].forEach(([x,y,o],i)=>{const q=new T.Mesh(new T.BoxGeometry(3,.4,3),mat(i?0xb3121f:0x1a1a1f,.4,.5,i?0x330005:0));q.position.set(x,y-.2,-2);q.receiveShadow=true;root.add(q);const a=avatar2(o);a.scale.setScalar(.45);a.position.set(x,y,-2);a.rotation.y=i?-.5:.5;root.add(a);npcs.push(a)})}
+if(0){for(let i=0;i<9;i++){const h=3+Math.random()*4,b=new T.Mesh(new T.BoxGeometry(1.4,h,1.4),mat(0x121216,.5,.3));b.position.set(-14+i*3.4,h/2-3,-9);sc.add(b);for(let j=0;j<h*1.2;j++){const w=new T.Mesh(new T.PlaneGeometry(.25,.25),new T.MeshBasicMaterial({color:Math.random()>.4?0xff3040:0x444450}));w.position.set(b.position.x+(Math.random()-.5)*1,Math.random()*h-3+.3,-8.28);sc.add(w)}}
+const lp=new T.Mesh(new T.CylinderGeometry(.06,.06,4),mat(0xb9bdc6,.3,.9));lp.position.set(7,2,-3);const lb=new T.Mesh(new T.SphereGeometry(.25),new T.MeshBasicMaterial({color:0xfff2c0}));lb.position.set(7,4.1,-3);sc.add(lp,lb)}
+let mx=0,my=0,vis=true,w=1,h=1;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+const rs=()=>{const b=cv.parentElement.getBoundingClientRect();w=b.width;h=b.height;ren.setSize(w,h,false);cam.aspect=w/h;cam.position.set(0,mob?4.6:4.2,w/h<1?20:13.5);cam.updateProjectionMatrix()};
+new ResizeObserver(rs).observe(cv.parentElement);rs();
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+const clk=new T.Clock();
+(function loop(){requestAnimationFrame(loop);if(!vis)return;const t=clk.getElapsedTime();
+root.rotation.y+=(mx*.5-root.rotation.y)*.05;root.rotation.x+=(my*.15-root.rotation.x)*.05;
+cam.position.x=Math.sin(t*.25)*(mode==2?2:1);cam.lookAt(mode==1&&w/h>1?-2.8:0,mode==1&&w/h<1?5.4:3,0);
+
+const u=av.userData;av.position.y=Math.sin(t*2)*.04;
+if(mode==1){u.R.rotation.z=2.6+Math.sin(t*5)*.35;u.L.rotation.z=-.08}else emote(av,t);
+npcs.forEach((a,i)=>{a.position.y=(i?2.2:1.2)+Math.sin(t*2+i)*.05;a.userData.head.rotation.y=Math.sin(t+i)*.4;a.userData.R.rotation.z=.15;a.userData.L.rotation.z=-.15});
+u.head.rotation.y=Math.sin(t*.8)*.2;
+fl.forEach(o=>{const d=o.userData;o.position.set(d.bx+mx*d.k*2,d.by+Math.sin(t+d.ph)*.35+(-my*d.k),d.bz);o.rotation.y=t*.8+d.ph});
+pts.rotation.y=t*.03;root.position.y=mode==1?Math.min(scrollY,innerHeight)*.006:0;pts.position.y=Math.sin(t*.4)*.3;
+rl.position.x=-5+Math.sin(t)*2;
+ren.render(sc,cam)})()}
+build('c1',1);build('c2',2);
+</script></body></html>
